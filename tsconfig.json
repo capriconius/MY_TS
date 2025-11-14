@@ -1,0 +1,20 @@
+{
+    "compilerOptions": {
+        "target": "esnext", // gera JS moderno
+        "module": "nodenext", // suporte a módulos Node
+        "rootDir": "./src", // onde estão os arquivos TS
+        "outDir": "./dist", // saída compilada
+        "strict": true, // tipagem rigorosa
+        "sourceMap": true, // útil para debug
+        "declaration": true, // gera arquivos .d.ts (tipos)
+        "skipLibCheck": true, // ignora checagem de libs externas
+        "esModuleInterop": true // compatibilidade com módulos comuns
+    },
+    "include": [
+        "src"
+    ], // compilar apenas src/
+    "exclude": [
+        "node_modules",
+        "dist"
+    ]
+}
